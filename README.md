@@ -45,4 +45,4 @@ To get started with this project, follow these steps:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under [MITNC-1.0](LICENSE) (MIT + No Claude License).
